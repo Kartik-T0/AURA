@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+chromadb
+google-genai
+pyjwt
+passlib[bcrypt]
+python-dotenv
+websockets
+pydantic
