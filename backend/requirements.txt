@@ -8,3 +8,4 @@ passlib[bcrypt]
 python-dotenv
 websockets
 pydantic
+python-multipart
